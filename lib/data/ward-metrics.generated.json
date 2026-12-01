@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-01T10:39:07.141Z",
+  "generatedAt": "2026-12-01T21:25:51.163Z",
   "destinationPostcode": "W1D 3QW",
   "arriveBy": "0900",
-  "journeyDate": "20261103",
-  "policeMonth": "2026-08",
+  "journeyDate": "20261208",
+  "policeMonth": "2026-09",
   "wardCount": 80,
   "completeCount": 0,
   "wards": [
@@ -19,22 +19,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 219,
+        "month": "2026-09",
+        "total": 188,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1378,
-        "2": 1723,
-        "3": 1902,
-        "4+": 2523
+        "1": 1380,
+        "2": 1727,
+        "3": 1907,
+        "4+": 2528
       },
       "profile": {
         "summary": "Barking Riverside is an official electoral area in Barking and Dagenham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -65,22 +65,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 100,
+        "month": "2026-09",
+        "total": 107,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1502,
-        "2": 1862,
-        "3": 2261,
-        "4+": 3199
+        "1": 1506,
+        "2": 1868,
+        "3": 2270,
+        "4+": 3212
       },
       "profile": {
         "summary": "High Barnet is an official electoral area in Barnet. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -111,22 +111,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 154,
+        "month": "2026-09",
+        "total": 180,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1231,
-        "2": 1529,
-        "3": 1870,
-        "4+": 2430
+        "1": 1235,
+        "2": 1535,
+        "3": 1879,
+        "4+": 2441
       },
       "profile": {
         "summary": "Sidcup is an official electoral area in Bexley. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -157,22 +157,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 583,
+        "month": "2026-09",
+        "total": 587,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1578,
-        "2": 1937,
-        "3": 2277,
-        "4+": 3058
+        "1": 1579,
+        "2": 1940,
+        "3": 2283,
+        "4+": 3067
       },
       "profile": {
         "summary": "Wembley is an official electoral area in Brent. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -203,22 +203,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 144,
+        "month": "2026-09",
+        "total": 114,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1318,
-        "2": 1649,
-        "3": 2002,
-        "4+": 2943
+        "1": 1328,
+        "2": 1662,
+        "3": 2019,
+        "4+": 2969
       },
       "profile": {
         "summary": "Bromley is an official electoral area in Bromley. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -249,22 +249,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1864,
+        "month": "2026-09",
+        "total": 1728,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "Camden Town is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -295,14 +295,14 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2574,
+        "month": "2026-09",
+        "total": 2311,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
@@ -336,22 +336,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1235,
+        "month": "2026-09",
+        "total": 1233,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1267,
-        "2": 1577,
-        "3": 1864,
-        "4+": 2674
+        "1": 1273,
+        "2": 1585,
+        "3": 1876,
+        "4+": 2691
       },
       "profile": {
         "summary": "Croydon Central is an official electoral area in Croydon. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -382,22 +382,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 751,
+        "month": "2026-09",
+        "total": 596,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1642,
-        "2": 2049,
-        "3": 2427,
-        "4+": 3316
+        "1": 1644,
+        "2": 2053,
+        "3": 2433,
+        "4+": 3326
       },
       "profile": {
         "summary": "Ealing Broadway is an official electoral area in Ealing. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -428,22 +428,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 381,
+        "month": "2026-09",
+        "total": 368,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1426,
-        "2": 1770,
-        "3": 2106,
-        "4+": 2817
+        "1": 1429,
+        "2": 1774,
+        "3": 2113,
+        "4+": 2826
       },
       "profile": {
         "summary": "Palmers Green is an official electoral area in Enfield. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -474,22 +474,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 706,
+        "month": "2026-09",
+        "total": 639,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1564,
-        "2": 1935,
-        "3": 2247,
-        "4+": 3006
+        "1": 1568,
+        "2": 1941,
+        "3": 2255,
+        "4+": 3017
       },
       "profile": {
         "summary": "Greenwich is an official electoral area in Greenwich. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -520,22 +520,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1620,
+        "month": "2026-09",
+        "total": 1639,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2007,
-        "2": 2498,
-        "3": 2856,
-        "4+": 3686
+        "1": 2015,
+        "2": 2510,
+        "3": 2872,
+        "4+": 3706
       },
       "profile": {
         "summary": "Hackney Central is an official electoral area in Hackney. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -566,22 +566,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1181,
+        "month": "2026-09",
+        "total": 1155,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2025,
-        "2": 2656,
-        "3": 3031,
-        "4+": 4234
+        "1": 2037,
+        "2": 2673,
+        "3": 3052,
+        "4+": 4265
       },
       "profile": {
         "summary": "Hammersmith is an official electoral area in Hammersmith and Fulham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -612,22 +612,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 662,
+        "month": "2026-09",
+        "total": 546,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1643,
-        "2": 2040,
-        "3": 2363,
-        "4+": 3196
+        "1": 1651,
+        "2": 2052,
+        "3": 2378,
+        "4+": 3217
       },
       "profile": {
         "summary": "Crouch End is an official electoral area in Haringey. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -658,22 +658,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 505,
+        "month": "2026-09",
+        "total": 514,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
         "1": 1395,
-        "2": 1718,
-        "3": 2069,
-        "4+": 2795
+        "2": 1720,
+        "3": 2075,
+        "4+": 2802
       },
       "profile": {
         "summary": "Harrow on the Hill is an official electoral area in Harrow. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -704,22 +704,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 375,
+        "month": "2026-09",
+        "total": 353,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1218,
-        "2": 1544,
-        "3": 1851,
-        "4+": 2499
+        "1": 1221,
+        "2": 1548,
+        "3": 1858,
+        "4+": 2508
       },
       "profile": {
         "summary": "Hylands & Harrow Lodge is an official electoral area in Havering. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -750,22 +750,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 376,
+        "month": "2026-09",
+        "total": 362,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1260,
-        "2": 1598,
-        "3": 1929,
-        "4+": 2654
+        "1": 1270,
+        "2": 1611,
+        "3": 1948,
+        "4+": 2678
       },
       "profile": {
         "summary": "Uxbridge is an official electoral area in Hillingdon. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -796,22 +796,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 599,
+        "month": "2026-09",
+        "total": 632,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1589,
-        "2": 1956,
-        "3": 2254,
-        "4+": 3093
+        "1": 1593,
+        "2": 1963,
+        "3": 2265,
+        "4+": 3106
       },
       "profile": {
         "summary": "Chiswick is an official electoral area in Hounslow. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -842,22 +842,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1731,
+        "month": "2026-09",
+        "total": 1690,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2189,
-        "2": 2712,
-        "3": 3022,
-        "4+": 4253
+        "1": 2196,
+        "2": 2722,
+        "3": 3034,
+        "4+": 4270
       },
       "profile": {
         "summary": "Laycock is an official electoral area in Islington. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -888,22 +888,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2252,
+        "month": "2026-09",
+        "total": 2058,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2674,
-        "2": 3475,
-        "3": 4130,
-        "4+": 5728
+        "1": 2691,
+        "2": 3500,
+        "3": 4163,
+        "4+": 5772
       },
       "profile": {
         "summary": "Notting Hill is an official electoral area in Kensington and Chelsea. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -934,22 +934,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 716,
+        "month": "2026-09",
+        "total": 647,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1386,
-        "2": 1765,
-        "3": 2167,
-        "4+": 2852
+        "1": 1394,
+        "2": 1776,
+        "3": 2183,
+        "4+": 2873
       },
       "profile": {
         "summary": "Kingston is an official electoral area in Kingston upon Thames. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -980,22 +980,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1683,
+        "month": "2026-09",
+        "total": 1450,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1890,
-        "2": 2353,
-        "3": 2696,
-        "4+": 3734
+        "1": 1905,
+        "2": 2372,
+        "3": 2719,
+        "4+": 3766
       },
       "profile": {
         "summary": "Brixton is an official electoral area in Lambeth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1026,22 +1026,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 946,
+        "month": "2026-09",
+        "total": 1047,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1459,
-        "2": 1793,
-        "3": 2062,
-        "4+": 2719
+        "1": 1462,
+        "2": 1798,
+        "3": 2070,
+        "4+": 2728
       },
       "profile": {
         "summary": "Brockley is an official electoral area in Lewisham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1072,22 +1072,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 401,
+        "month": "2026-09",
+        "total": 352,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1645,
-        "2": 2032,
-        "3": 2418,
-        "4+": 3281
+        "1": 1653,
+        "2": 2043,
+        "3": 2433,
+        "4+": 3301
       },
       "profile": {
         "summary": "Wimbledon is an official electoral area in Merton. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1118,22 +1118,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1517,
+        "month": "2026-09",
+        "total": 1444,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1631,
-        "2": 1995,
-        "3": 2216,
-        "4+": 2677
+        "1": 1639,
+        "2": 2006,
+        "3": 2229,
+        "4+": 2692
       },
       "profile": {
         "summary": "Stratford is an official electoral area in Newham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1164,22 +1164,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 253,
+        "month": "2026-09",
+        "total": 260,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1373,
-        "2": 1689,
-        "3": 1992,
-        "4+": 2724
+        "1": 1381,
+        "2": 1699,
+        "3": 2006,
+        "4+": 2742
       },
       "profile": {
         "summary": "Wanstead is an official electoral area in Redbridge. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1210,22 +1210,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 67,
+        "month": "2026-09",
+        "total": 56,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1744,
-        "2": 2237,
-        "3": 2703,
-        "4+": 3936
+        "1": 1755,
+        "2": 2254,
+        "3": 2725,
+        "4+": 3969
       },
       "profile": {
         "summary": "Richmond is an official electoral area in Richmond upon Thames. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1256,22 +1256,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2629,
+        "month": "2026-09",
+        "total": 2540,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Borough & Bankside is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1302,22 +1302,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 482,
+        "month": "2026-09",
+        "total": 425,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1248,
-        "2": 1567,
-        "3": 1916,
-        "4+": 2513
+        "1": 1256,
+        "2": 1579,
+        "3": 1931,
+        "4+": 2533
       },
       "profile": {
         "summary": "Sutton is an official electoral area in Sutton. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1348,22 +1348,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1182,
+        "month": "2026-09",
+        "total": 995,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1998,
-        "2": 2427,
-        "3": 2760,
-        "4+": 3390
+        "1": 2005,
+        "2": 2436,
+        "3": 2772,
+        "4+": 3404
       },
       "profile": {
         "summary": "Canary Wharf is an official electoral area in Tower Hamlets. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1394,22 +1394,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 365,
+        "month": "2026-09",
+        "total": 391,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1407,
-        "2": 1732,
-        "3": 2035,
-        "4+": 2579
+        "1": 1421,
+        "2": 1750,
+        "3": 2058,
+        "4+": 2607
       },
       "profile": {
         "summary": "Walthamstow is an official electoral area in Waltham Forest. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1440,22 +1440,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 985,
+        "month": "2026-09",
+        "total": 882,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1943,
-        "2": 2469,
-        "3": 2818,
-        "4+": 3828
+        "1": 1950,
+        "2": 2479,
+        "3": 2831,
+        "4+": 3845
       },
       "profile": {
         "summary": "Battersea is an official electoral area in Wandsworth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1486,22 +1486,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 4276,
+        "month": "2026-09",
+        "total": 3936,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2557,
-        "2": 3320,
-        "3": 3912,
-        "4+": 5447
+        "1": 2563,
+        "2": 3330,
+        "3": 3926,
+        "4+": 5466
       },
       "profile": {
         "summary": "Soho & West End is an official electoral area in Westminster. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1532,22 +1532,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1661,
+        "month": "2026-09",
+        "total": 1584,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2007,
-        "2": 2498,
-        "3": 2856,
-        "4+": 3686
+        "1": 2015,
+        "2": 2510,
+        "3": 2872,
+        "4+": 3706
       },
       "profile": {
         "summary": "Dalston is an official electoral area in Hackney. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1578,22 +1578,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2242,
+        "month": "2026-09",
+        "total": 2066,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2007,
-        "2": 2498,
-        "3": 2856,
-        "4+": 3686
+        "1": 2015,
+        "2": 2510,
+        "3": 2872,
+        "4+": 3706
       },
       "profile": {
         "summary": "Hoxton is an official electoral area in Hackney. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1624,22 +1624,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1171,
+        "month": "2026-09",
+        "total": 1088,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2007,
-        "2": 2498,
-        "3": 2856,
-        "4+": 3686
+        "1": 2015,
+        "2": 2510,
+        "3": 2872,
+        "4+": 3706
       },
       "profile": {
         "summary": "Stoke Newington is an official electoral area in Hackney. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1670,22 +1670,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1650,
+        "month": "2026-09",
+        "total": 1430,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2189,
-        "2": 2712,
-        "3": 3022,
-        "4+": 4253
+        "1": 2196,
+        "2": 2722,
+        "3": 3034,
+        "4+": 4270
       },
       "profile": {
         "summary": "Finsbury Park is an official electoral area in Islington. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1716,22 +1716,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1696,
+        "month": "2026-09",
+        "total": 1579,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2189,
-        "2": 2712,
-        "3": 3022,
-        "4+": 4253
+        "1": 2196,
+        "2": 2722,
+        "3": 3034,
+        "4+": 4270
       },
       "profile": {
         "summary": "Highbury is an official electoral area in Islington. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1762,22 +1762,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2711,
+        "month": "2026-09",
+        "total": 2507,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2189,
-        "2": 2712,
-        "3": 3022,
-        "4+": 4253
+        "1": 2196,
+        "2": 2722,
+        "3": 3034,
+        "4+": 4270
       },
       "profile": {
         "summary": "Clerkenwell is an official electoral area in Islington. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1808,22 +1808,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2605,
+        "month": "2026-09",
+        "total": 2412,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "King's Cross is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1854,22 +1854,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 394,
+        "month": "2026-09",
+        "total": 314,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "Hampstead is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1900,22 +1900,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1041,
+        "month": "2026-09",
+        "total": 928,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "West Hampstead is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1946,22 +1946,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1532,
+        "month": "2026-09",
+        "total": 1429,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "Kentish Town is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -1992,22 +1992,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1166,
+        "month": "2026-09",
+        "total": 1032,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2063,
-        "2": 2634,
-        "3": 3071,
-        "4+": 3986
+        "1": 2069,
+        "2": 2644,
+        "3": 3083,
+        "4+": 4003
       },
       "profile": {
         "summary": "Primrose Hill is an official electoral area in Camden. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2038,22 +2038,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 3094,
+        "month": "2026-09",
+        "total": 2903,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2557,
-        "2": 3320,
-        "3": 3912,
-        "4+": 5447
+        "1": 2563,
+        "2": 3330,
+        "3": 3926,
+        "4+": 5466
       },
       "profile": {
         "summary": "Marylebone is an official electoral area in Westminster. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2084,22 +2084,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1729,
+        "month": "2026-09",
+        "total": 1703,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2557,
-        "2": 3320,
-        "3": 3912,
-        "4+": 5447
+        "1": 2563,
+        "2": 3330,
+        "3": 3926,
+        "4+": 5466
       },
       "profile": {
         "summary": "Maida Vale is an official electoral area in Westminster. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2130,22 +2130,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1470,
+        "month": "2026-09",
+        "total": 1498,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2557,
-        "2": 3320,
-        "3": 3912,
-        "4+": 5447
+        "1": 2563,
+        "2": 3330,
+        "3": 3926,
+        "4+": 5466
       },
       "profile": {
         "summary": "Pimlico is an official electoral area in Westminster. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2176,22 +2176,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2377,
+        "month": "2026-09",
+        "total": 2249,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2557,
-        "2": 3320,
-        "3": 3912,
-        "4+": 5447
+        "1": 2563,
+        "2": 3330,
+        "3": 3926,
+        "4+": 5466
       },
       "profile": {
         "summary": "Bayswater is an official electoral area in Westminster. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2222,22 +2222,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1048,
+        "month": "2026-09",
+        "total": 925,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2674,
-        "2": 3475,
-        "3": 4130,
-        "4+": 5728
+        "1": 2691,
+        "2": 3500,
+        "3": 4163,
+        "4+": 5772
       },
       "profile": {
         "summary": "Chelsea is an official electoral area in Kensington and Chelsea. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2268,22 +2268,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1295,
+        "month": "2026-09",
+        "total": 1209,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2674,
-        "2": 3475,
-        "3": 4130,
-        "4+": 5728
+        "1": 2691,
+        "2": 3500,
+        "3": 4163,
+        "4+": 5772
       },
       "profile": {
         "summary": "Earl's Court is an official electoral area in Kensington and Chelsea. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2314,22 +2314,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 847,
+        "month": "2026-09",
+        "total": 793,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2025,
-        "2": 2656,
-        "3": 3031,
-        "4+": 4234
+        "1": 2037,
+        "2": 2673,
+        "3": 3052,
+        "4+": 4265
       },
       "profile": {
         "summary": "Fulham is an official electoral area in Hammersmith and Fulham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2360,22 +2360,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1796,
+        "month": "2026-09",
+        "total": 1700,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 2025,
-        "2": 2656,
-        "3": 3031,
-        "4+": 4234
+        "1": 2037,
+        "2": 2673,
+        "3": 3052,
+        "4+": 4265
       },
       "profile": {
         "summary": "Shepherd's Bush is an official electoral area in Hammersmith and Fulham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2406,22 +2406,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1313,
+        "month": "2026-09",
+        "total": 1170,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1890,
-        "2": 2353,
-        "3": 2696,
-        "4+": 3734
+        "1": 1905,
+        "2": 2372,
+        "3": 2719,
+        "4+": 3766
       },
       "profile": {
         "summary": "Clapham is an official electoral area in Lambeth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2452,22 +2452,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1639,
+        "month": "2026-09",
+        "total": 1774,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1890,
-        "2": 2353,
-        "3": 2696,
-        "4+": 3734
+        "1": 1905,
+        "2": 2372,
+        "3": 2719,
+        "4+": 3766
       },
       "profile": {
         "summary": "Vauxhall is an official electoral area in Lambeth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2498,22 +2498,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 663,
+        "month": "2026-09",
+        "total": 616,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1890,
-        "2": 2353,
-        "3": 2696,
-        "4+": 3734
+        "1": 1905,
+        "2": 2372,
+        "3": 2719,
+        "4+": 3766
       },
       "profile": {
         "summary": "Streatham is an official electoral area in Lambeth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2544,22 +2544,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1482,
+        "month": "2026-09",
+        "total": 1371,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Peckham is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2590,22 +2590,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 2250,
+        "month": "2026-09",
+        "total": 2271,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Bermondsey is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2636,22 +2636,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 929,
+        "month": "2026-09",
+        "total": 835,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Rotherhithe is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2682,22 +2682,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 445,
+        "month": "2026-09",
+        "total": 394,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Dulwich is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2728,22 +2728,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1558,
+        "month": "2026-09",
+        "total": 1540,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1907,
-        "2": 2387,
-        "3": 2779,
-        "4+": 3670
+        "1": 1923,
+        "2": 2409,
+        "3": 2805,
+        "4+": 3705
       },
       "profile": {
         "summary": "Camberwell is an official electoral area in Southwark. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2774,22 +2774,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 969,
+        "month": "2026-09",
+        "total": 960,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1459,
-        "2": 1793,
-        "3": 2062,
-        "4+": 2719
+        "1": 1462,
+        "2": 1798,
+        "3": 2070,
+        "4+": 2728
       },
       "profile": {
         "summary": "Deptford is an official electoral area in Lewisham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2820,22 +2820,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 445,
+        "month": "2026-09",
+        "total": 383,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1459,
-        "2": 1793,
-        "3": 2062,
-        "4+": 2719
+        "1": 1462,
+        "2": 1798,
+        "3": 2070,
+        "4+": 2728
       },
       "profile": {
         "summary": "Forest Hill is an official electoral area in Lewisham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2866,22 +2866,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 730,
+        "month": "2026-09",
+        "total": 702,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1459,
-        "2": 1793,
-        "3": 2062,
-        "4+": 2719
+        "1": 1462,
+        "2": 1798,
+        "3": 2070,
+        "4+": 2728
       },
       "profile": {
         "summary": "Catford is an official electoral area in Lewisham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2912,22 +2912,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 707,
+        "month": "2026-09",
+        "total": 718,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1943,
-        "2": 2469,
-        "3": 2818,
-        "4+": 3828
+        "1": 1950,
+        "2": 2479,
+        "3": 2831,
+        "4+": 3845
       },
       "profile": {
         "summary": "Tooting is an official electoral area in Wandsworth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -2958,22 +2958,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 588,
+        "month": "2026-09",
+        "total": 663,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1943,
-        "2": 2469,
-        "3": 2818,
-        "4+": 3828
+        "1": 1950,
+        "2": 2479,
+        "3": 2831,
+        "4+": 3845
       },
       "profile": {
         "summary": "Putney is an official electoral area in Wandsworth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3004,22 +3004,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 582,
+        "month": "2026-09",
+        "total": 564,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1943,
-        "2": 2469,
-        "3": 2818,
-        "4+": 3828
+        "1": 1950,
+        "2": 2479,
+        "3": 2831,
+        "4+": 3845
       },
       "profile": {
         "summary": "Balham is an official electoral area in Wandsworth. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3050,22 +3050,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 785,
+        "month": "2026-09",
+        "total": 822,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1642,
-        "2": 2049,
-        "3": 2427,
-        "4+": 3316
+        "1": 1644,
+        "2": 2053,
+        "3": 2433,
+        "4+": 3326
       },
       "profile": {
         "summary": "Acton is an official electoral area in Ealing. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3096,22 +3096,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 610,
+        "month": "2026-09",
+        "total": 451,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1642,
-        "2": 2049,
-        "3": 2427,
-        "4+": 3316
+        "1": 1644,
+        "2": 2053,
+        "3": 2433,
+        "4+": 3326
       },
       "profile": {
         "summary": "Hanwell is an official electoral area in Ealing. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3142,22 +3142,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 853,
+        "month": "2026-09",
+        "total": 768,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1642,
-        "2": 2049,
-        "3": 2427,
-        "4+": 3316
+        "1": 1644,
+        "2": 2053,
+        "3": 2433,
+        "4+": 3326
       },
       "profile": {
         "summary": "Southall is an official electoral area in Ealing. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3188,22 +3188,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 451,
+        "month": "2026-09",
+        "total": 449,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1589,
-        "2": 1956,
-        "3": 2254,
-        "4+": 3093
+        "1": 1593,
+        "2": 1963,
+        "3": 2265,
+        "4+": 3106
       },
       "profile": {
         "summary": "Brentford is an official electoral area in Hounslow. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3234,22 +3234,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 223,
+        "month": "2026-09",
+        "total": 257,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1744,
-        "2": 2237,
-        "3": 2703,
-        "4+": 3936
+        "1": 1755,
+        "2": 2254,
+        "3": 2725,
+        "4+": 3969
       },
       "profile": {
         "summary": "Twickenham is an official electoral area in Richmond upon Thames. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3280,22 +3280,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 368,
+        "month": "2026-09",
+        "total": 292,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1744,
-        "2": 2237,
-        "3": 2703,
-        "4+": 3936
+        "1": 1755,
+        "2": 2254,
+        "3": 2725,
+        "4+": 3969
       },
       "profile": {
         "summary": "Kew is an official electoral area in Richmond upon Thames. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3326,22 +3326,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 376,
+        "month": "2026-09",
+        "total": 332,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1643,
-        "2": 2040,
-        "3": 2363,
-        "4+": 3196
+        "1": 1651,
+        "2": 2052,
+        "3": 2378,
+        "4+": 3217
       },
       "profile": {
         "summary": "Muswell Hill is an official electoral area in Haringey. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3372,22 +3372,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1110,
+        "month": "2026-09",
+        "total": 955,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1643,
-        "2": 2040,
-        "3": 2363,
-        "4+": 3196
+        "1": 1651,
+        "2": 2052,
+        "3": 2378,
+        "4+": 3217
       },
       "profile": {
         "summary": "Tottenham Hale is an official electoral area in Haringey. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3418,22 +3418,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 741,
+        "month": "2026-09",
+        "total": 645,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1407,
-        "2": 1732,
-        "3": 2035,
-        "4+": 2579
+        "1": 1421,
+        "2": 1750,
+        "3": 2058,
+        "4+": 2607
       },
       "profile": {
         "summary": "Leytonstone is an official electoral area in Waltham Forest. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3464,22 +3464,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 668,
+        "month": "2026-09",
+        "total": 545,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1407,
-        "2": 1732,
-        "3": 2035,
-        "4+": 2579
+        "1": 1421,
+        "2": 1750,
+        "3": 2058,
+        "4+": 2607
       },
       "profile": {
         "summary": "Leyton is an official electoral area in Waltham Forest. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3510,22 +3510,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 1197,
+        "month": "2026-09",
+        "total": 1145,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1631,
-        "2": 1995,
-        "3": 2216,
-        "4+": 2677
+        "1": 1639,
+        "2": 2006,
+        "3": 2229,
+        "4+": 2692
       },
       "profile": {
         "summary": "Canning Town is an official electoral area in Newham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3556,22 +3556,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 903,
+        "month": "2026-09",
+        "total": 895,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1631,
-        "2": 1995,
-        "3": 2216,
-        "4+": 2677
+        "1": 1639,
+        "2": 2006,
+        "3": 2229,
+        "4+": 2692
       },
       "profile": {
         "summary": "Forest Gate is an official electoral area in Newham. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3602,22 +3602,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 818,
+        "month": "2026-09",
+        "total": 898,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1373,
-        "2": 1689,
-        "3": 1992,
-        "4+": 2724
+        "1": 1381,
+        "2": 1699,
+        "3": 2006,
+        "4+": 2742
       },
       "profile": {
         "summary": "Ilford is an official electoral area in Redbridge. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
@@ -3648,22 +3648,22 @@
       },
       "destinationPostcode": "W1D 3QW",
       "arriveBy": "0900",
-      "journeyDate": "20261103",
+      "journeyDate": "20261208",
       "commute": {
         "publicTransport": null,
         "walking": null
       },
       "crime": {
-        "month": "2026-08",
-        "total": 251,
+        "month": "2026-09",
+        "total": 240,
         "radiusMiles": 1,
         "source": "data.police.uk"
       },
       "rentByBedroom": {
-        "1": 1373,
-        "2": 1689,
-        "3": 1992,
-        "4+": 2724
+        "1": 1381,
+        "2": 1699,
+        "3": 2006,
+        "4+": 2742
       },
       "profile": {
         "summary": "South Woodford is an official electoral area in Redbridge. Commute is measured from the area reference point, reported crime uses a one-mile radius, and rent uses the latest available ONS borough-level average for the selected bedroom count.",
